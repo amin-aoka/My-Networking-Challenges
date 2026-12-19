@@ -11,15 +11,17 @@ Rather than focusing solely on theoretical concepts or step-by-step configuratio
 
 Each scenario focuses on:
 
-Identifying the problem or network requirement.
+<ul> 
+<li>Identifying the problem or network requirement.</li>
 
-Analyzing the network topology and configuration.
+<li>Analyzing the network topology and configuration.</li>
 
-Investigating possible causes.
+<li>Investigating possible causes.</li>
 
-Implementing an appropriate solution.
+<li>Implementing an appropriate solution.</li>
 
-Verifying the results.
+<li>Verifying the results.</li>
+</ul>
 
 <h2>Lab Environment</h2>
 
