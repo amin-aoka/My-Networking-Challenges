@@ -7,7 +7,7 @@ i heard from current network manager making fun of earlier network engineer of t
 
 <h2>Analyzing and Investigating</h2>
 
-<h2>Solution and implementation</h2>
+<h2>Solution and Implementation</h2>
 
 <h2>Verification</h2>
 
